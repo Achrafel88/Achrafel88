@@ -271,5 +271,5 @@ def languages(t, compact, gh):
             tile(588, y - 5, 8, s)
             c.text(608, y, k, 15.5)
             c.text(806, y, f"{v}%", 15.5, t["muted"], anchor="end")
-        c.text(40, 234, "One tile is one percent of the code in my public repositories.", 14.5, t["muted"])
+        c.text(40, 234, "One tile is one percent of my public code, without bundled libraries.", 14.5, t["muted"])
     return c

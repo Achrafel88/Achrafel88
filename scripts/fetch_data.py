@@ -13,6 +13,9 @@ from datetime import date
 from pathlib import Path
 
 FILE = Path(__file__).resolve().parent.parent / "data/github.json"
+# These repositories have third-party libraries committed, which would drown out real code.
+# Remove a name once its libraries are gone from the repository.
+SKIP_LANGUAGES = {"app-ispits"}
 QUERY = """
 query($login: String!, $after: String) {
   user(login: $login) {
@@ -22,7 +25,7 @@ query($login: String!, $after: String) {
     all: repositories(privacy: PUBLIC, ownerAffiliations: OWNER) { totalCount }
     repositories(first: 100, after: $after, privacy: PUBLIC, ownerAffiliations: OWNER, isFork: false) {
       pageInfo { hasNextPage endCursor }
-      nodes { languages(first: 30) { edges { size node { name } } } }
+      nodes { name languages(first: 30) { edges { size node { name } } } }
     }
   }
 }"""
@@ -44,6 +47,8 @@ def collect(login, token, ask=ask):
     while True:
         u = ask(login, after, token)
         for repo in u["repositories"]["nodes"]:
+            if repo["name"] in SKIP_LANGUAGES:
+                continue
             for e in repo["languages"]["edges"]:
                 langs[e["node"]["name"]] += e["size"]
         page = u["repositories"]["pageInfo"]

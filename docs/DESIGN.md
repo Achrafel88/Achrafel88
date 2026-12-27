@@ -14,7 +14,7 @@ Everything comes from the khatam, the eight-point star at the centre of Moroccan
 
 - **Stack.** One star is one public repository whose manifest or imports use the technology. The list is in `data/stack.json`.
 - **Astrolabe.** One turn is one year. The angle is the date, the ring is the weekday (Sunday inside, Saturday outside) and the size is the number of contributions. The thin line joins active days in order. It is left out above 90 active days, where it would become noise.
-- **Languages.** 100 tiles, one per percent of code size.
+- **Languages.** 100 tiles, one per percent of code size. Repositories with committed libraries are skipped (`SKIP_LANGUAGES` in `scripts/fetch_data.py`).
 
 `data/github.json` ships with a snapshot from 27 December 2026: contributions from the public profile, languages measured from the repositories. The workflow replaces it with GitHub's own figures, so the language split may shift slightly on the first run.
 
