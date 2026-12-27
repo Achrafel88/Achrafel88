@@ -1,0 +1,31 @@
+{
+  "_note": "Every entry lists the public repositories whose manifests or imports use the technology. Add a repo here when you ship one.",
+  "Interface": {
+    "Tailwind CSS": ["aedev", "badrportfolio", "calories-calculator", "time_calculator", "Noor", "writeeditor", "Gestion_Stock_Approvisionnement-main", "Demo_translate"],
+    "React": ["aedev", "badrportfolio", "calories-calculator", "time_calculator", "Noor", "writeeditor", "Gestion_Stock_Approvisionnement-main"],
+    "Framer Motion": ["aedev", "badrportfolio", "calories-calculator", "Noor", "writeeditor"],
+    "Next.js": ["aedev", "badrportfolio", "calories-calculator", "time_calculator"],
+    "Three.js": ["aedev", "badrportfolio"]
+  },
+  "Server": {
+    "MySQL": ["Noor", "pfe", "first_app_spring_boot", "springboot-angular-app", "app-ispits"],
+    "Laravel": ["Gestion_Stock_Approvisionnement-main", "Demo_translate", "pfe"],
+    "Spring Boot": ["first_app_spring_boot", "springboot-angular-app"],
+    "Flask": ["app-ispits"],
+    "Express": ["Noor"]
+  },
+  "Data and AI": {
+    "pandas": ["miniprojet", "app-ispits"],
+    "Matplotlib": ["miniprojet", "Model_plantvillage_CNN"],
+    "TensorFlow, Keras": ["Model_plantvillage_CNN"],
+    "PyTorch, Transformers": ["chatboot"],
+    "scikit-learn": ["Model_plantvillage_CNN"]
+  },
+  "Languages": {
+    "Python": ["Model_plantvillage_CNN", "chatboot", "likeword", "miniprojet", "rmbg", "script-games", "app-ispits"],
+    "TypeScript": ["aedev", "badrportfolio", "calories-calculator", "time_calculator", "Noor"],
+    "JavaScript": ["writeeditor", "todoist", "Gestion_Stock_Approvisionnement-main", "Noor"],
+    "PHP": ["Gestion_Stock_Approvisionnement-main", "Demo_translate", "pfe"],
+    "Java": ["first_app_spring_boot", "springboot-angular-app"]
+  }
+}
