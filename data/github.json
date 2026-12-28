@@ -1,11 +1,11 @@
 {
   "login": "Achrafel88",
-  "as_of": "2026-12-27",
+  "as_of": "2026-12-28",
   "public_repos": 34,
   "contributions": {
     "total": 31,
     "from": "2025-12-28",
-    "to": "2026-12-27",
+    "to": "2026-12-28",
     "days": {
       "2026-01-06": 1,
       "2026-03-02": 2,
@@ -30,7 +30,7 @@
     "Jupyter Notebook": 167060,
     "Blade": 161780,
     "JavaScript": 146774,
-    "Python": 122291,
+    "Python": 122564,
     "CSS": 57869,
     "HTML": 12321,
     "Java": 11131,
